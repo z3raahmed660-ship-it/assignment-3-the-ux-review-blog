@@ -1,0 +1,171 @@
+* { 
+    margin: 0;
+     padding: 0;
+      box-sizing: border-box;
+ }
+body { 
+    font-family: 'Exo', sans-serif;
+     background-color: #fbf093; 
+    }
+
+.box { 
+    background-color: white; 
+    border: 3px solid black;
+     box-shadow: 6px 6px 0 black;
+     }
+
+.navbar {
+  display: flex;
+   justify-content: space-between;
+  margin: 10px; 
+  padding: 15px;
+  background-color: white;
+   border: 3px solid black;
+    border-radius: 15px;
+}
+.navbar span {
+     color: orange;
+     }
+.navbar button {
+     padding: 5px 10px;
+     }
+
+.hero {
+     display: flex; 
+     flex-wrap: wrap; 
+     gap: 30px; 
+     padding: 20px;
+     }
+.hero div {
+     flex: 1 1 300px;
+     }
+.hero img {
+     flex: 1 1 300px;
+      width: 100%;
+       align-self: flex-start;
+     }
+.badge {
+     display: inline-block;
+      background-color: black;
+       color: white;
+        padding: 10px; }
+h1 {
+     font-size: 48px;
+      margin: 20px 0;
+       text-shadow: 5px 5px 0 #333;
+     }
+h1 span {
+     display: block;
+     }
+.red {
+     color: red;
+     }
+.blue {
+     color: blue;
+     }
+.text {
+     padding: 20px;
+      margin-bottom: 20px;
+     }
+button {
+     padding: 15px; 
+     margin-bottom: 10px;
+      font-weight: bold;
+     }
+.box.dark {
+     background-color: black;
+      color: white;
+     }
+
+.articles { 
+    padding: 20px;
+     background-color: #f5f5f5; 
+}
+.card {
+    padding: 20px;
+     margin-top: 30px;
+     }
+.thumb img {
+     width: 200px;
+      border: 3px solid black;
+     }
+.label, .tag {
+     display: inline-block;
+      padding: 5px 10px;
+       margin: 5px 0;
+        border: 3px solid black;
+     }
+.label {
+     background-color: tomato;
+     }
+.hot {
+     background-color: cornflowerblue;
+     }
+.viral { 
+    background-color: violet;
+ }
+.tag {
+     background-color: gold;
+     }
+.green { background-color: lightgreen;
+}
+.pink {background-color: pink;
+}
+h2, h3, h4, section p, footer p { 
+margin: 10px 0; 
+}
+.purple { 
+color: purple; 
+}
+.cat { 
+padding: 15px; 
+border: 3px solid black; 
+}
+.lightblue { 
+background-color: #dbeafe; 
+}
+.lavender { 
+background-color: #f1e8fd; 
+}
+.authors { 
+padding: 20px; background-color: #f9d356; 
+text-align: center; 
+}
+.authors .card { 
+background-color: #fcf9c6; 
+}
+.authors .green { 
+background-color: #e2fbe9; 
+}
+.authors .pink { 
+background-color: #f8e6f2; 
+}
+.authors img { 
+width: 150px; 
+border: 5px solid black; 
+}
+.dark-btn { 
+background-color: black; 
+color: white; 
+}
+.quote { 
+padding: 15px; 
+margin-top: 20px; 
+border: 3px solid black; 
+}
+.quote img { 
+width: 60px; 
+
+border: 3px solid black; 
+}
+footer { 
+padding: 20px; background-color: black; color: white; 
+}
+footer input { 
+width: 100%; 
+padding: 15px; 
+margin: 10px 0; 
+}
+footer .tag { 
+width: 100%; 
+}
